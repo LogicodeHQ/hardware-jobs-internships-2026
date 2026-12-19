@@ -2,7 +2,7 @@
 
 A curated list of hardware engineering internships.
 
-**Last updated:** 2026-12-19 04:42 UTC
+**Last updated:** 2026-12-19 13:58 UTC
 
 ---
 
@@ -17,7 +17,7 @@ A curated list of hardware engineering internships.
 | Ambiq | MCU Software Security Intern | Austin, TX | <a href="https://job-boards.greenhouse.io/ambiqmicroinc/jobs/4469944009?utm_source=Simplify&ref=Simplify" target="_blank">Apply</a> | 0d |
 | Monarch Quantum | Technology Track Intern | Boston, MASan Diego, CA | <a href="https://apply.workable.com/monarch-quantum/j/354B8E0ED9/apply?utm_source=Simplify&ref=Simplify" target="_blank">Apply</a> | 0d |
 | Nokia | RFIC Design Intern 🎓 | New Providence, NJ | <a href="https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/43011?utm_source=Simplify&ref=Simplify" target="_blank">Apply</a> | 0d |
-| Infleqtion | Embedded Systems Intern - Time-Sensitive Networks | Madison, WIChicago, ILLouisville, CO | <a href="https://apply.workable.com/infleqtion/j/08C5925B21/apply?utm_source=Simplify&ref=Simplify" target="_blank">Apply</a> | 0d |
+| Infleqtion | Embedded Systems Intern - Time-Sensitive Networks | Madison, WIChicago, ILLouisville, CO | <a href="https://apply.workable.com/infleqtion/j/08C5925B21/apply?utm_source=Simplify&ref=Simplify" target="_blank">Apply</a> | 1d |
 | Lux Aeterna | Electrical Engineer Intern | Denver, CO | <a href="https://luxaeterna.applytojob.com/apply/jKU5tMYH31/Summer-Internship-Electrical-Engineer?utm_source=Simplify&ref=Simplify" target="_blank">Apply</a> | 1d |
 | Planet Labs | Electrical Engineer Intern | SF | <a href="https://job-boards.greenhouse.io/planetlabs/jobs/8458174?utm_source=Simplify&ref=Simplify" target="_blank">Apply</a> | 1d |
 | Northrop Grumman | Hardware Electronics Engineer Intern | Buffalo, NY | <a href="https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-New-York-Buffalo/XMLNAME-2027-H-W-Electronics-Engineering-Intern---Buffalo-NY_R10264833?utm_source=Simplify&ref=Simplify" target="_blank">Apply</a> | 1d |
@@ -32,7 +32,7 @@ A curated list of hardware engineering internships.
 | Analog Devices | RF Design Engineer Intern 🎓 | Wilmington, MA | <a href="https://analogdevices.wd1.myworkdayjobs.com/External/job/US-MA-Wilmington/RF-Design-Engineering-Intern_R267549-1?utm_source=Simplify&ref=Simplify" target="_blank">Apply</a> | 2d |
 | Figure | Embedded Software Engineer Intern | San Jose, CA | <a href="https://job-boards.greenhouse.io/figureai/jobs/4736969006?utm_source=Simplify&ref=Simplify" target="_blank">Apply</a> | 2d |
 | Cantor Fitzgerald | UK Technology Intern - FMX | London, UK | <a href="https://hdow.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1003/job/250937?utm_source=Simplify&ref=Simplify" target="_blank">Apply</a> | 2d |
-| Nokia | Radio Frequency Integrated Circuit Research Co-op 🎓 | New Providence, NJ | <a href="https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42879?utm_source=Simplify&ref=Simplify" target="_blank">Apply</a> | 2d |
+| Nokia | Opto-Electronic Integration Research Co-op 🎓 | New Providence, NJ | <a href="https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42824?utm_source=Simplify&ref=Simplify" target="_blank">Apply</a> | 2d |
 | onsemi | Semiconductor Device Engineering Intern 🎓 | Scottsdale, AZ | <a href="https://hctz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/2506291?utm_source=Simplify&ref=Simplify" target="_blank">Apply</a> | 3d |
 | Crane Co. | Test Engineer Intern - Electrical Test | Burbank, CA | <a href="https://cranecompany.wd5.myworkdayjobs.com/Careers/job/Burbank-California/Test-Engineering-Intern--Electrical-Test-_JR103012?utm_source=Simplify&ref=Simplify" target="_blank">Apply</a> | 3d |
 | Collaborative Robotics | Software Engineer Intern - Autonomy | Santa Clara, CA | <a href="https://jobs.ashbyhq.com/cobot/bd756ea5-7cd6-4c43-b9ea-2fc3bce3cca0/application?embed=true&utm_source=Simplify&ref=Simplify" target="_blank">Apply</a> | 3d |
@@ -40,10 +40,10 @@ A curated list of hardware engineering internships.
 | Pacific Northwest National Laboratory | NSIP Undergraduate Intern - Physical Detection Systems & Deployment | Seattle, WARichland, WA | <a href="https://careers.pnnl.gov/jobs/16091?icims=1&lang=en-us&utm_source=Simplify&ref=Simplify" target="_blank">Apply</a> | 3d |
 | onsemi | Mask Design Automation Intern | Allen, TX | <a href="https://hctz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/2507474?utm_source=Simplify&ref=Simplify" target="_blank">Apply</a> | 3d |
 | RFA Engineering | Software Engineer Intern | Dubuque, IA | <a href="https://recruiting2.ultipro.com/RFA1000RFAE/JobBoard/c6360fd1-bd6a-45b8-984f-6d7b65050c8b/OpportunityDetail?opportunityId=1037753a-6f29-4796-93b0-ca64925643cc&utm_source=Simplify&ref=Simplify" target="_blank">Apply</a> | 3d |
-| Renesas Electronics | Embedded Electronics Intern | Bourne End, UK | <a href="https://jobs.smartrecruiters.com/RenesasElectronics/744000167214530?utm_source=Simplify&ref=Simplify" target="_blank">Apply</a> | 3d |
-| Infleqtion | Test Automation Engineer Intern | Louisville, CO | <a href="https://apply.workable.com/coldquanta/j/22DA2E4F8D/apply?utm_source=Simplify&ref=Simplify" target="_blank">Apply</a> | 3d |
-| Twenty-Six Defense | Electrical Engineer Intern | Roanoke, VA | <a href="https://jobs.dayforcehcm.com/en-US/twentysixd/ESACAREERSITE/jobs/10753?utm_source=Simplify&ref=Simplify" target="_blank">Apply</a> | 3d |
-| Infleqtion | Embedded Systems Intern - Distributed Online Decoders 🎓 | Madison, WIChicago, ILLouisville, CO | <a href="https://apply.workable.com/coldquanta/j/27D1E1EC6A/apply?utm_source=Simplify&ref=Simplify" target="_blank">Apply</a> | 3d |
+| Renesas Electronics | Embedded Electronics Intern | Bourne End, UK | <a href="https://jobs.smartrecruiters.com/RenesasElectronics/744000167214530?utm_source=Simplify&ref=Simplify" target="_blank">Apply</a> | 4d |
+| Infleqtion | Test Automation Engineer Intern | Louisville, CO | <a href="https://apply.workable.com/coldquanta/j/22DA2E4F8D/apply?utm_source=Simplify&ref=Simplify" target="_blank">Apply</a> | 4d |
+| Twenty-Six Defense | Electrical Engineer Intern | Roanoke, VA | <a href="https://jobs.dayforcehcm.com/en-US/twentysixd/ESACAREERSITE/jobs/10753?utm_source=Simplify&ref=Simplify" target="_blank">Apply</a> | 4d |
+| Infleqtion | Embedded Systems Intern - Distributed Online Decoders 🎓 | Madison, WIChicago, ILLouisville, CO | <a href="https://apply.workable.com/coldquanta/j/27D1E1EC6A/apply?utm_source=Simplify&ref=Simplify" target="_blank">Apply</a> | 4d |
 | Nokia | Photonic Test Co-op | NYC | <a href="https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42685?utm_source=Simplify&ref=Simplify" target="_blank">Apply</a> | 4d |
 | Skydio | Camera Systems Engineering Intern | San Mateo, CA | <a href="https://jobs.ashbyhq.com/skydio/d0434556-f668-45f5-a20f-8cebc9565a52/application?embed=true&utm_source=Simplify&ref=Simplify" target="_blank">Apply</a> | 4d |
 | Marvell | Switch Architecture Intern 🎓 | Santa Clara, CA | <a href="https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Santa-Clara-CA/Switch-Architecture-Intern--MS---Summer-2027_2604422-1?utm_source=Simplify&ref=Simplify" target="_blank">Apply</a> | 4d |
@@ -74,7 +74,7 @@ A curated list of hardware engineering internships.
 | Lightmatter | Laser Development Intern 🎓 | Mountain View, CA | <a href="https://boards.greenhouse.io/lightmatter/jobs/5506048008?utm_source=Simplify&ref=Simplify" target="_blank">Apply</a> | 9d |
 | Renesas Electronics | Reliability Stress Lab Engineering Intern | Palm Bay, FL | <a href="https://jobs.smartrecruiters.com/RenesasElectronics/744000166307190?utm_source=Simplify&ref=Simplify" target="_blank">Apply</a> | 9d |
 | Schneider Electric | Electrical Engineer Intern | Cedar Rapids, IA | <a href="https://se.jibeapply.com/jobs/145215?icims=1&lang=en-us&utm_source=Simplify&ref=Simplify" target="_blank">Apply</a> | 9d |
-| Acquired Data Solutions | Test Integration Engineer Intern | Rockville, MD | <a href="https://acquiredata.bamboohr.com/careers/26/?utm_source=Simplify&ref=Simplify" target="_blank">Apply</a> | 9d |
+| Acquired Data Solutions | Test Integration Engineer Intern | Rockville, MD | <a href="https://acquiredata.bamboohr.com/careers/26/?utm_source=Simplify&ref=Simplify" target="_blank">Apply</a> | 10d |
 | Microchip Technology | Student Engineering Intern | Whiteley, UK | <a href="https://wd5.myworkdaysite.com/recruiting/microchiphr/External/job/United-Kingdom---Whiteley/Student-Engineering-Intern--12-Month-Placement----Summer-2027-Start_R5084-26?utm_source=Simplify&ref=Simplify" target="_blank">Apply</a> | 10d |
 | Marvell | Digital IC Design Intern Co-op - BS/MS | Ottawa, ON, Canada | <a href="https://marvell.wd1.myworkdayjobs.com/MarvellCareers2/job/Ottawa-Canada/Digital-IC-Design-Intern----BS-MS--Co-Op-2027_2605648?utm_source=Simplify&ref=Simplify" target="_blank">Apply</a> | 10d |
 | KLA | Systems Engineering Intern 🎓 | Milpitas, CA | <a href="https://kla.wd1.myworkdayjobs.com/UR/job/Milpitas-CA/Systems-Engineering-Intern_2643794?utm_source=Simplify&ref=Simplify" target="_blank">Apply</a> | 10d |
@@ -89,7 +89,7 @@ A curated list of hardware engineering internships.
 | Boston Dynamics | Compute Electrical Engineer Co-op | Waltham, MA | <a href="https://bostondynamics.wd1.myworkdayjobs.com/Boston_Dynamics/job/Waltham-Office-POST/Compute-Electrical-Engineer-Co-Op_R3488?utm_source=Simplify&ref=Simplify" target="_blank">Apply</a> | 11d |
 | Nokia | Bell Labs Platform & ASIC Research Intern 🎓 | New Jersey | <a href="https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/41797?utm_source=Simplify&ref=Simplify" target="_blank">Apply</a> | 11d |
 | Ralliant | Hardware Engineer Intern | Beaverton, OR | <a href="https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/11206?utm_source=Simplify&ref=Simplify" target="_blank">Apply</a> | 11d |
-| Honeywell Aerospace | Embedded Software Engineer Intern | Tewkesbury, UK | <a href="https://icfcjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Aerospace/job/99122790?utm_source=Simplify&ref=Simplify" target="_blank">Apply</a> | 11d |
+| Honeywell Aerospace | Embedded Software Engineer Intern | Tewkesbury, UK | <a href="https://icfcjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Aerospace/job/99122790?utm_source=Simplify&ref=Simplify" target="_blank">Apply</a> | 12d |
 | Marvell | Synthesis and STA Intern | Santa Clara, CA | <a href="https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Santa-Clara-CA/Synthesis-and-STA-Intern--BS---Summer-2027_2604005-1?utm_source=Simplify&ref=Simplify" target="_blank">Apply</a> | 12d |
 | KLA | Electrical Engineer Intern | Milpitas, CA | <a href="https://kla.wd1.myworkdayjobs.com/UR/job/Milpitas-CA/Electrical-Engineering-Intern_2643759?utm_source=Simplify&ref=Simplify" target="_blank">Apply</a> | 12d |
 | Firefly Aerospace | Software Engineering Intern | Cedar Park, TX | <a href="https://fireflyspace.wd115.myworkdayjobs.com/firefly/job/Cedar-Park-TX/Internship---Software-Engineering---Summer-2027_JR100491?utm_source=Simplify&ref=Simplify" target="_blank">Apply</a> | 12d |
@@ -133,7 +133,7 @@ A curated list of hardware engineering internships.
 | Etched | Signal Integrity and Power Integrity Intern | San Jose, CA | <a href="https://jobs.ashbyhq.com/etched/45639738-0414-43e2-a5e7-b4acc928d62d/application?embed=true&utm_source=Simplify&ref=Simplify" target="_blank">Apply</a> | 28d |
 | Skyworks | Radio Frequency Application Co-op | Woburn, MA | <a href="https://careers.skyworksinc.com/job/Woburn-RF-Application-SummerFall-Co-op-MA-01801/1452636200/?ats=successfactors&utm_source=Simplify&ref=Simplify" target="_blank">Apply</a> | 28d |
 | Ralliant | Software Design Engineer Intern | Beaverton, OR | <a href="https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/11154?utm_source=Simplify&ref=Simplify" target="_blank">Apply</a> | 28d |
-| Honeywell Aerospace | Embedded Engineer Intern | United States | <a href="https://icfcjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Aerospace/job/120770?utm_source=Simplify&ref=Simplify" target="_blank">Apply</a> | 28d |
+| Honeywell Aerospace | Embedded Engineer Intern | United States | <a href="https://icfcjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Aerospace/job/120770?utm_source=Simplify&ref=Simplify" target="_blank">Apply</a> | 29d |
 | Lucid Motors | ADAS Systems Integration Intern | Newark, CA | <a href="https://lucidmotors.com/careers/search/5290790007?gh_jid=5290790007&utm_source=Simplify&ref=Simplify" target="_blank">Apply</a> | 29d |
 | Lawrence Livermore National Laboratory (LLNL) | Engineering Intern | Livermore, CA | <a href="https://jobs.smartrecruiters.com/LLNL/3743990016986011?utm_source=Simplify&ref=Simplify" target="_blank">Apply</a> | 29d |
 | Littelfuse | R&D Engineering Intern | Rapid City, SD | <a href="https://littelfuse.wd1.myworkdayjobs.com/Littelfuse-University-Relations/job/Rapid-City/R-D-Engineering-Intern_JR-112833-1?utm_source=Simplify&ref=Simplify" target="_blank">Apply</a> | 29d |
